@@ -1,6 +1,6 @@
 # polars-nlp
 
-[![CI](https://github.com/diegoperez956/polars-nlp/actions/workflows/ci.yml/badge.svg)](https://github.com/diegoperez956/polars-nlp/actions/workflows/ci.yml)
+[![CI](https://github.com/papayuh/polars-nlp/actions/workflows/ci.yml/badge.svg)](https://github.com/papayuh/polars-nlp/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -61,7 +61,7 @@ The CLI prints:
 ### Installation
 
 ```bash
-git clone https://github.com/diegoperez956/polars-nlp.git
+git clone https://github.com/papayuh/polars-nlp.git
 cd polars-nlp
 
 python3 -m venv .venv
